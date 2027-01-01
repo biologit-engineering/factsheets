@@ -25,6 +25,13 @@ The repository is structured as follows:
 * [**1.0.5.1 (Jun-22)**](https://github.com/biologit-engineering/factsheets/tree/main/mlm-ai/PROD5)
 * [**BETA2 (Sep-21)**](https://github.com/biologit-engineering/factsheets/tree/main/mlm-ai/BETA2)
 
+**Dataset splits on page 3.** For PROD14 and PROD5, the 10% in section 3.1 corresponds to the combined validation and test sets. Section 3.3 lists them separately. The test set alone accounts for about 5% of abstracts in each release.
+
+| Release | Validation | Test | Total abstracts |
+| --- | ---: | ---: | ---: |
+| 1.1.14.4 (PROD14) | 1,358 | 1,359 | 27,161 |
+| 1.0.5.1 (PROD5) | 1,338 | 1,339 | 26,761 |
+
 ## About biologit MLM-AI
 
 For more details about biologit MLM-AI, please see:
